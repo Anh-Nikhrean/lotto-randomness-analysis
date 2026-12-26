@@ -1,0 +1,3 @@
+method,chi_square_statistic,p_value,reject_null
+Conventional Chi-Square,47.92714870395634,0.47580793480908473,False
+Monte Carlo Chi-Square,47.92714870395634,0.2761,False
